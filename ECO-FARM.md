@@ -51,4 +51,4 @@ Human Resources
 ===============
 * [x] **hr_expense_advance_clearing** -- HR Expense Advance Clearing
 * [x] **hr_expense_invoice** -- HR Expense Invoicing
-* [x] **hr_expense_payment_difference** -- -- HR Expense Payment Diff
+* [x] **hr_expense_payment_difference** -- HR Expense Payment Diff
