@@ -1,6 +1,7 @@
 Following are list of modules. Checked module signify that it has been included in eco_farm source code.
 
-If checked in wiki, make sure it is also in excel sheet -- https://docs.google.com/spreadsheets/d/1WMIs3Ufk2KfH9SzEjgQxLMucXocr8Ox2yiZAYXzXGSY/edit#gid=0
+**If checked in wiki, make sure it is also in excel control sheet**
+https://docs.google.com/spreadsheets/d/1WMIs3Ufk2KfH9SzEjgQxLMucXocr8Ox2yiZAYXzXGSY/edit#gid=0
 
 
 System Configurations
