@@ -46,6 +46,7 @@ Stock
 * [x] **product_secondary_unit** -- Product Secondary Unit
 * [x] **stock_secondary_unit** -- Stock Secondary Unit
 * [x] **product_sequence** -- Product Sequence
+* [ ] **stock_card_report** -- Stock Card Report
 
 Human Resources
 ===============
