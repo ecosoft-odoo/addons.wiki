@@ -16,37 +16,37 @@ Accounting
 * [ ] **l10n_th_account_report** -- TH Accounting Reports, i.e., VAT, PND Reports
 * [ ] **account_financial_report** -- OCA Accounting Reports, ie.., General ledger, Trial Balance, Open Items, Aged Partner Balance, VAT Report, Journal Ledger
 * [ ] **account_billing** -- Account Billing
-* [ ] Invoice Remibursable -- Invoice Remibursable
-* [ ] Netting Invoice/Refund -- Netting Invoice/Refund
-* [ ] Asset Management -- Asset Management
-* [ ] Account Document Reversal -- Account Document Reversal
-* [ ] Invoice/Refund Linkage -- Invoice/Refund Linkage
-* [ ] Payment Intransit -- Payment Intransit
-* [ ] Payment Intransit Multi Deduction -- Payment Intransit Multi Deduction
-* [ ] Payment Intransit Document Reversal -- Payment Intransit Document Reversal
-* [ ] Account Financail Risk -- Account Financail Risk
-* [ ] Sales Financail Risk -- Sales Financail Risk
-* [ ] Stock Financail Risk -- Stock Financail Risk
+* [ ] **account_invoice_reimbursable** -- Invoice Remibursable
+* [ ] **account_menu_invoice_refund** -- Netting Invoice/Refund
+* [ ] **account_asset_management** -- Asset Management
+* [ ] **account_document_reversal** -- Account Document Reversal
+* [ ] **account_invoice_refund_link** -- Invoice/Refund Linkage
+* [ ] **account_payment_intransit** -- Payment Intransit
+* [ ] **account_payment_intransit_deduction** -- Payment Intransit Multi Deduction
+* [ ] **account_payment_intransit_reversal** -- Payment Intransit Document Reversal
+* [ ] **account_financial_risk** -- Account Financial Risk
+* [ ] **sale_financial_risk** -- Sales Financial Risk
+* [ ] **stock_financial_risk** -- Stock Financial Risk
 
 Sales
 =====
-* [ ] Sales Order Line Sequence -- Sales Order Line Sequence
-* [ ] Sales Invoice Plan -- Sales Invoice Plan
+* [ ] **sale_order_line_sequence** -- Sales Order Line Sequence
+* [ ] **sale_invoice_plan** -- Sales Invoice Plan
 
 Purchasing
 =========
-* [ ] Purchase Deposit -- Purchase Deposit
+* [ ] **purchase_deposit** -- Purchase Deposit
 
 Stock
 =====
-* [ ] Stock Product Kit Helper -- Stock Product Kit Helper
-* [ ] Product Brands -- Product Brands​
-* [ ] Product Secondary Unit -- Product Secondary Unit
-* [ ] Stock Secondary Unit -- Stock Secondary Unit
-* [ ] Product Sequence -- Product Sequence
+* [ ] **stock_picking_product_kit_helper** -- Stock Product Kit Helper
+* [ ] **product_brand** -- Product Brands​
+* [ ] **product_secondary_unit** -- Product Secondary Unit
+* [ ] **stock_secondary_unit** -- Stock Secondary Unit
+* [ ] **product_sequence** -- Product Sequence
 
 Human Resources
 ===============
-* [ ] HR Expense Advance Clearing -- HR Expense Advance Clearing
-* [ ] HR Expense Invoicing -- HR Expense Invoicing
-* [ ] HR Expense Payment Diff -- HR Expense Payment Diff
+* [ ] **hr_expense_advance_clearing** -- HR Expense Advance Clearing
+* [ ] **hr_expense_invoice** -- HR Expense Invoicing
+* [ ] **hr_expense_payment_difference** -- -- HR Expense Payment Diff
